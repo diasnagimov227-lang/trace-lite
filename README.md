@@ -1,5 +1,5 @@
 # TRACE Lite — Поиск подозрительных транзакций
-
+🌐 Живое демо: [https://diasnagimov227-lang.github.io/trace-lite/](https://diasnagimov227-lang.github.io/trace-lite/)
 Веб-прототип для аналитика банка по кейсу **TRACE Lite** (хакатон QUATATHON).
 Помогает выявлять подозрительные операции, формировать риск-скор (0–100) с объяснениями, экспортировать `results.csv` и исследовать граф связей между счетами.
 
@@ -9,7 +9,7 @@
 
 1. Клонируйте репозиторий и перейдите в папку проекта:
    ```bash
-   git clone <URL_РЕПОЗИТОРИЯ>
+   git clone https://github.com/diasnagimov227-lang/trace-lite.git
    cd trace-lite
    ```
 2. Установите зависимости:
